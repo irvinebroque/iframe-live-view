@@ -1,0 +1,17 @@
+{
+  "name": "iframe-live-view",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --local --port 8787",
+    "deploy:dry-run": "wrangler deploy --dry-run",
+    "test:browser": "node scripts/smoke-browser.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^4.102.0"
+  },
+  "overrides": {
+    "esbuild": "0.28.1",
+    "ws": "8.21.0"
+  }
+}
