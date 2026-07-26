@@ -8,7 +8,7 @@
     "test:browser": "node scripts/smoke-browser.mjs"
   },
   "devDependencies": {
-    "wrangler": "^4.102.0"
+    "wrangler": "^4.114.0"
   },
   "overrides": {
     "esbuild": "0.28.1",
